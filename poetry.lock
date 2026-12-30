@@ -839,19 +839,19 @@ mypy_extensions = ">=1.2.0"
 
 [[package]]
 name = "linkify-it-py"
-version = "2.2.0"
+version = "3.0.0"
 description = "Links recognition library with FULL unicode support."
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "linkify_it_py-2.2.0-py3-none-any.whl", hash = "sha256:3adc40eb5af300b2605fcfdb968c24e1d780a90f1f2221af7c15e5111e94d443"},
-    {file = "linkify_it_py-2.2.0.tar.gz", hash = "sha256:907acd2d17ac1fbb9ddb62c8957ccbd6158cac602231a15c3b0cd1e215f03cee"},
+    {file = "linkify_it_py-3.0.0-py3-none-any.whl", hash = "sha256:95bbc09281fab031a09ffefc38781b571274580cd9aefb799372f802f939a070"},
+    {file = "linkify_it_py-3.0.0.tar.gz", hash = "sha256:74429c310671d90e23af91fb0d632a2c19aa291657154488f5bbf7948d2dd2b1"},
 ]
 
 [package.extras]
 benchmark = ["pytest", "pytest-benchmark"]
-dev = ["black", "flake8", "isort", "pre-commit", "pyproject-flake8"]
+dev = ["black", "flake8", "isort", "mypy", "pre-commit", "pyproject-flake8"]
 doc = ["myst-parser", "sphinx", "sphinx_book_theme"]
 test = ["coverage", "pytest", "pytest-cov", "pytest-timeout"]
 
@@ -2149,4 +2149,4 @@ test = ["covdefaults (>=2.3)", "coverage (>=7.2.7)", "coverage-enable-subprocess
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.10"
-content-hash = "e01558f2041da69dda2bff0cb5a1eca38a44709fcf30411beccadefe51b728b9"
+content-hash = "c3b62d7ddf3401cf69d44ffacab0048f4c98ac421148f07c05a535d2bdb789ca"
